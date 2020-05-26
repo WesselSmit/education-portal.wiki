@@ -13,11 +13,10 @@ In the end we have some valuable feedback we'll use to iterate the concept with!
 Constructive feedback:
 * Categorize announcements
 * Interface should reflect whether or not a announcement has been read
-Op een visuele manier feedback geven of je een bericht/mededeling al gelezen hebt
-Mogelijkheid hebben om in 1x naar Brightspace te gaan vanuit het menu in plaats van elke keer eerst naar de detailpagina te hoeven gaan.
-Bij persoonlijke voorkeuren aan kunnen geven of je het rooster wel of niet in je dashboard wil zien
-Doorlinken naar een externe resource het liefst in een nieuw tabblad
+* Users should be able to directly navigate to the external resource (without visiting the detail page) from the menu
+* Users should be able to hide/show the daily/weekly timetable widget
+* External resources should open in a new tab
 
 Positive feedback:
-Vakkenoverzicht met docenten erbij is fijn, hierdoor hoef je niet door alle docenten te zoeken.
-Studievoortgang op het dashboard is handig
+* Course overview with links to the teachers is a nice touch, now you don't have to search through the long staff list
+* Study progress is nice

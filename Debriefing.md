@@ -1,65 +1,64 @@
-## De opdracht
+## The assignment
 
-De informatie die studenten nodig hebben tijdens hun opleiding is verspreid over verschillende platformen en dit kan soms onoverzichtelijk worden. Ontwerp een platform met een gebruiksvriendelijke navigatie en look en feel zodat studenten alle informatie makkelijk op een centrale plek kunnen vinden.
+The information that students need during their education is spread over different platforms and this can sometimes become confusing. Design a platform with user-friendly navigation & look and feel so that students can easily find all information in a central location.
 
-### Hoofdvraag
+### Main question
 
-Hoe presenteer je een grote hoeveelheid informatie op een overzichtelijke manier waar gebruikers op intuïtieve manier doorheen kunnen navigeren?
+How do you present a large amount of information in a clear way that users can navigate through intuitively?
 
-### Deelvragen
+### Side questions
 
-Welke manieren bied je aan om gebruikers de app te laten personaliseren?
-Wat voor invloed hebben personalisaties op de interface?
-Hoe behoud je overzicht wanneer je grote hoeveelheden data hebt?
-Hoe kan je het beste navigeren door grote hoeveelheden informatie?
-Hoe maak je navigeren intuitief?
+What options can you offer to let users personalise the app?
+What influences on the interface do the personalisation have?
+How do you maintain an overview with large amounts of data?
+What is the best way to navigate through large amounts of data?
+How do you maintain a intuitive navigation?
 
-## Doelen
+## Goals
 
-### Hoofddoel
+### Main goal
 
-Presenteer de grote hoeveelheid data op een overzichtelijke manier
+Present the large amount of data in a clear manner
 
-### Haalbaar
+### Achievability
 
-Aangeven wat je persoonlijk voorkeuren zijn
-Interface aanpassen op basis van de persoonlijke voorkeuren
-De app is in de stijl van de HvA
+Allow users to indicate wha their preferences are
+Interface should reflect personal preferences
+The app uses the HvA design
 
-### Niet haalbaar
+### Not feasible
 
 ...
 
-## Middelen
+## Resources
 
 ### Github 
 
-Hier zullen we de documentatie en code publiceren voor het project.
+We'll publish the documentation and code for this project in this wiki.
 
 ### Socket.io
 
-Op deze manier kunnen we communiceren met real-time data op de server. Ook kunnen we hier onderscheid maken tussen gebruikers en op deze manier bijvoorbeeld belangrijke meldingen naar een hele groep sturen of gericht aan een persoon. (ipv XML/SOAP)
+Using socket.io we can establish a real-time connection between the server and client. This also allows us to notify the user in the app without having to reload the page. We use this instead of XML/SOAP.
 
-## Opleveren
+## Deliverables
 
-Design Rationale (debriefing, uitleg van het probleem en uitleg van de code)
-Product biografie (proces, werkwijze, planning, schetsen/design en testen)
-Een werkend prototype met echte data
+Design Rational (debriefing, explanation about the problem and the code)
+Product biography (process, workflow, planning, sketches/design en tests)
+A working prototype with real data
 
-Wat kan de gebruiker doen is ons prototype:
-De gebruiker kan zelf aangeven welke data voor hem belangrijk is en deze zelf in een bepaalde volgorde zetten op zijn homepage/dashboard. Elke keer wanneer de gebruiker dan op de pagina komt staat alle informatie die hij/zij belangrijk vindt in de gewenste volgorde. De gebruiker kan ook navigeren naar pagina’s om zo meer informatie te krijgen over de data op de homepage/dashboard of om informatie te vinden die daar niet staat maar op dat moment wel nodig heeft.
+What the user can do with our prototype:
+The user is able to indicate what data is important to them and can (re)arrange the dashboard/homepage order to their liking. These preferences are saved in localStorage and form the new good-default interface. The user also has the option to navigate to detailpages which contain additional information and explanations about the app and it's linked external websites.
 
-De applicatie bevat dus:
-* Een pagina waar de gebruiker zijn voorkeuren aan kan geven
-* Een overzicht van belangrijke informatie op basis van de voorkeuren
-* Detail-pagina’s:
-    - Vakkenoverzicht
-    - Rooster
-    - Studieresultaten
-    - Studievoortgang
-    - Docent informatie
-    - overzicht samenwerkingsomgevingen
-    - Mededelingen
+The application includes:
+* A page where the user can specify their preferences 
+* An overview of the most important information based on preferences (dashboard)
+* Detail-pages:
+    - Course overview
+    - Timetables
+    - Studie results
+    - Studie progress
+    - Staff information
+    - Overview teamsites
+    - Announcements
     - Mail
-* Een duidelijke navigatie waarmee de gebruiker door de app kan navigeren en belangrijke informatie snel kan vinden
-
+* A clear and intuitive navigation which allows users to navigate the app and find important information easily.

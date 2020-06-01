@@ -6,27 +6,27 @@ The information that students need during their education is spread over differe
 
 How do you present a large amount of information in a clear way that users can navigate through intuitively?
 
-### Deelvragen
+### Side questions
 
-What options can you offer to let users personalize the app?
+What options can you offer to let users personalise the app?
 What influences on the interface do the personalisation have?
 How do you maintain an overview with large amounts of data?
 What is the best way to navigate through large amounts of data?
 How do you maintain a intuitive navigation?
 
-## Doelen
+## Goals
 
-### Hoofddoel
+### Main goal
 
-Presenteer de grote hoeveelheid data op een overzichtelijke manier
+Present the large amount of data in a clear manner
 
-### Haalbaar
+### Achievability
 
-Aangeven wat je persoonlijk voorkeuren zijn
-Interface aanpassen op basis van de persoonlijke voorkeuren
-De app is in de stijl van de HvA
+Allow users to indicate wha their preferences are
+Interface should reflect personal preferences
+The app uses the HvA design
 
-### Niet haalbaar
+### Not doable
 
 ...
 

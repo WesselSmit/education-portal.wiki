@@ -1,3 +1,7 @@
+* [Home](https://github.com/WesselSmit/education-portal/wiki)
+
+<hr>
+
 User Tests
 * [User Test 1](https://github.com/WesselSmit/education-portal/wiki/User-Test-1)
 * [User Test 2](https://github.com/WesselSmit/education-portal/wiki/User-Test-2)

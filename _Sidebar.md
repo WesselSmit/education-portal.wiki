@@ -4,4 +4,4 @@ Documentation
 
 User Tests
 * [User Test 1](https://github.com/WesselSmit/education-portal/wiki/User-Test-1)
-* [User test 4](https://github.com/WesselSmit/education-portal/wiki/User-test-4)
+* [User Test 4](https://github.com/WesselSmit/education-portal/wiki/User-test-4)

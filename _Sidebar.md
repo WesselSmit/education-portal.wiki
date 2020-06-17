@@ -13,3 +13,7 @@ Design Reviews
 * [Design Review 1](https://github.com/WesselSmit/education-portal/wiki/Design-Review-1)
 * [Design Review 2](https://github.com/WesselSmit/education-portal/wiki/Design-Review-2)
 * [Design Review 3](https://github.com/WesselSmit/education-portal/wiki/Design-Review-3)
+
+To the client
+* [The data we missed and wrote ourselves](https://github.com/WesselSmit/education-portal/wiki/The-data-we-missed-and-wrote-ourselves)
+* [Our advices](https://github.com/WesselSmit/education-portal/wiki/Our-advices)

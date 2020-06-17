@@ -6,9 +6,9 @@ One of the main problems with the current portal is how most resource/content ar
 
 You can use priorities to create an overview with multiple levels and give emphasis to the most important pages, however you should be able to find all services/resources in the menu. Students don't know where else to look for content.
 
-# Bring most important data forward
+# Bring important data forward
 
-
+Based on the provided research and out personal experience as students we created a dashboard displaying the prioritized content. most students only use the portal for a few select features, by displaying this data in the dashboard we improve the user experience and we ensure that students don't have to visit external resources. By bringing the data forward the portal is an extension of the services instead of a resource-link hub.
 
 # Allow users to customise app
 

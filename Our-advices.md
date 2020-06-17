@@ -12,5 +12,7 @@ Based on the provided research and out personal experience as students we create
 
 # Allow users to customise app
 
+After several user tests we noticed that priorities can differ for students, that's why customising the portal is critical. By allowing users to personalise the portal you offer control, but more importantly you improve the user experience by giving users the possibility to organise the content in a way that makes sense to them.
+
 
 

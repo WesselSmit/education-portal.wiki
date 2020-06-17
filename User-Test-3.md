@@ -4,6 +4,9 @@ For this user test we've added a lot of content; widgets, detail pages, design f
 
 Our goal this user test is to ask how students feel about the progress and if there's anything that doesn't work the way they expect it to.
 
+>`notes` are our observations and whatever we jotted down in the user test, `feedback` is from the form the students had to fill out after each test session
+
+
 # Notes
 
 constructive feedback:

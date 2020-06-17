@@ -1,5 +1,3 @@
-Welcome to the education-portal wiki!
-
 This repo has 3 documentations:
 
 [**Readme**](https://github.com/WesselSmit/education-portal/blob/master/README.md)

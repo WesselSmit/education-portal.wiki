@@ -1,4 +1,4 @@
-Friday Juni 12th, 2020
+Friday June 12th, 2020
 
 Today was our last user test session, we wanted to focus most on the iterations, and what enhancements we should implement in our last days before the deadline. Basically we tried to find out what has priority and what is less important. We gave the students a walk-through of all changes and our ideas for the app in the next week. After that we asked some questions and sparred with some students and their suggestions.
 
